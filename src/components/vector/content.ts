@@ -2,7 +2,7 @@
 // Change the brand here and it updates everywhere.
 
 /** Fill with the published site origin (e.g. https://example.com) to make og:image absolute. */
-export const SITE_URL = "https://vector-cinematic-story.lovable.app";
+export const SITE_URL = "";
 export const OG_IMAGE_PATH = "/assets/ASSET%202.jpg";
 
 const PRICE = 240;
