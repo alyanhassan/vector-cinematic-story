@@ -5,7 +5,7 @@ OVERPASS / 01 is an editorial campaign website for a concept night-running shoe,
 ## Tech Stack
 
 - **Framework**: React 19, TypeScript, TanStack Start, TanStack Router, TanStack Query
-- **Build & Server**: Vite 8, Nitro (`node-server` preset)
+- **Build & Server**: Vite 8, Nitro (Vercel preset)
 - **Styling**: Tailwind CSS 4, `tw-animate-css`, `clsx`, `tailwind-merge`
 - **Motion & Scroll**: Framer Motion, Lenis
 - **UI & Forms**: Radix UI Dialog, React Hook Form, Zod (`@hookform/resolvers`)
@@ -31,11 +31,10 @@ npm install
 npm run dev
 ```
 
-Build and preview a production bundle:
+Build a production bundle:
 
 ```bash
 npm run build
-npm run preview
 ```
 
 Additional checks:

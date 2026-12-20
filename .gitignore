@@ -12,6 +12,7 @@ dist-ssr
 build
 .vite
 .output
+.vercel
 .vinxi
 .tanstack/**
 .nitro
